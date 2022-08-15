@@ -6,3 +6,6 @@ Si fuera uno de los dueños de los animales y expusieran mis datos personales, h
 Se los denuncia por Vulnerar los principios relativos a la protección de datos, tal como consta en el Capitulo II de la Ley.
 El responsable principal es el dueño de la veterinaria al facilitar todos los datos personales de sus clientes a una persona ajena al comercio. Pero también hay gran responsabilidad del programador al no tener criterio técnico, ético ni moral de la acción que estaba llevando a cabo.
 La responsabilidad que le cabe a cada uno sera según dicta el capitulo V y Capitulo VI del la Ley de Protección de Datos Personales.
+
+ALUMNOS: GOMEZ ALLOSA, VICTOR JAVIER
+         SEGOVIA, SEBASTIAN
